@@ -1,0 +1,301 @@
+body {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: black;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem; /* espacio entre enlaces */
+  padding: 1rem 2rem;
+  background: rgba(0, 0, 0, 0.7); /* fondo oscuro semitransparente */
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+nav a {
+  color: #fff;
+  font-size: 1.2rem; /* tamaño mediano */
+  text-decoration: none;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  /* efecto neón */
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #fff,
+    0 0 40px #b3faff,
+    0 0 80px #b3faff;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #b3faff;
+  text-shadow: 
+    0 0 5px #b3faff,
+    0 0 10px #b3faff,
+    0 0 20px #b3faff,
+    0 0 40px #fff,
+    0 0 80px #fff;
+}
+
+h1 {
+  text-align: center;
+  font-size: 4rem;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 2rem 0;
+  padding: 400px;
+
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #b3faff,
+    0 0 40px #b3faff,
+    0 0 80px #b3faff;
+
+  animation: flicker 2s infinite alternate;
+}
+
+@keyframes flicker {
+  0% {
+    text-shadow: 
+      0 0 5px #fff,
+      0 0 10px #fff,
+      0 0 20px #b3faff,
+      0 0 40px #b3faff,
+      0 0 80px #b3faff;
+  }
+  50% {
+    text-shadow: 
+      0 0 2px #fff,
+      0 0 5px #b3faff,
+      0 0 10px #b3faff,
+      0 0 20px #b3faff;
+  }
+  100% {
+    text-shadow: 
+      0 0 5px #fff,
+      0 0 15px #fff,
+      0 0 30px #b3faff,
+      0 0 60px #b3faff,
+      0 0 120px #b3faff;
+  }
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 15px rgba(179, 250, 255, 0.6),
+              0 0 30px rgba(179, 250, 255, 0.4);
+}
+
+thead {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+thead th {
+  padding: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #b3faff,
+    0 0 20px #b3faff;
+}
+
+tbody td {
+  padding: 0.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+tbody tr:hover {
+  background: rgba(179, 250, 255, 0.1);
+  box-shadow: 0 0 10px #b3faff;
+}
+
+#act {
+  background: transparent;
+  border: 2px solid #39ff14;
+  color: #39ff14;
+  padding: 0.4rem 1rem;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #39ff14, 0 0 10px #39ff14;
+  box-shadow: 0 0 10px #39ff14;
+  transition: 0.3s ease;
+}
+
+#act:hover {
+  background: #39ff14;
+  color: #000;
+  box-shadow: 0 0 20px #39ff14, 0 0 40px #39ff14;
+}
+
+/* Botón Eliminar - rojo neón */
+#eli {
+  background: transparent;
+  border: 2px solid #ff073a;
+  color: #ff073a;
+  padding: 0.4rem 1rem;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #ff073a, 0 0 10px #ff073a;
+  box-shadow: 0 0 10px #ff073a;
+  transition: 0.3s ease;
+}
+
+#eli:hover {
+  background: #ff073a;
+  color: #000;
+  box-shadow: 0 0 20px #ff073a, 0 0 40px #ff073a;
+}
+
+
+h2 {
+  text-align: center;
+  font-size: 2.5rem; /* más pequeño que el h1 */
+  color: #fff;
+  margin: 1.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  /* efecto neón más sutil que el h1 */
+  text-shadow: 
+    0 0 4px #fff,
+    0 0 8px #b3faff,
+    0 0 16px #b3faff;
+
+  /* animación suave */
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 
+      0 0 4px #fff,
+      0 0 8px #b3faff,
+      0 0 16px #b3faff;
+  }
+  100% {
+    text-shadow: 
+      0 0 6px #fff,
+      0 0 12px #b3faff,
+      0 0 24px #b3faff;
+  }
+}
+
+form {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 15px rgba(179, 250, 255, 0.6),
+              0 0 30px rgba(179, 250, 255, 0.4);
+  width: 400px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+
+label {
+  color: #fff;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.3rem;
+  text-shadow: 0 0 5px #b3faff, 0 0 10px #b3faff;
+}
+
+input, select, textarea {
+  background: transparent;
+  border: 2px solid #b3faff;
+  color: #fff;
+  padding: 0.7rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+  text-shadow: 0 0 5px #b3faff;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #39ff14;
+  box-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14;
+}
+
+form button {
+  background: transparent;
+  border: 2px solid #39ff14;
+  color: #39ff14;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #39ff14, 0 0 10px #39ff14;
+  box-shadow: 0 0 10px #39ff14;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  background: #39ff14;
+  color: #000;
+  box-shadow: 0 0 20px #39ff14, 0 0 40px #39ff14;
+}
+
+.page {
+  min-height: 100vh;
+  color: white;
+  font-family: sans-serif;
+  text-shadow: 0 0 10px white, 0 0 20px cyan;
+}
+
+.home-page{
+  background: url("/FondoHome.webp") center/cover no-repeat;
+}
+
+.enemigo-page{
+  background: url("/fnafp.jpg") center/cover no-repeat;
+}
+
+.ce-page{
+  background: url("/fnaf.jpeg") center/cover no-repeat;
+}
+
+.nivel-page{
+    background: url("/jardin.png") center/cover no-repeat;
+}
+
+.cn-page{
+    background: url("/mario.jpeg") center/cover no-repeat;
+}
+
+.ne-page{
+    background: url("/pvz.jpg") center/cover no-repeat;
+}
+
+.niven-page{
+  background: url("/kng.webp") center/cover no-repeat;
+}
+
+.cne-page{
+  background: url("/lunas.jpg") center/cover no-repeat;
+}
