@@ -20,6 +20,7 @@ function CrearNivEn(){
                 })
             
         }
+        
 
     return(
         <div className="page cne-page">

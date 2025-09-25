@@ -8,6 +8,9 @@ import CrearNivel from './CrearNivel'
 import NivEnGet from './NivEnGet'
 import Home from './Home'
 import CrearNivEn from './CrearNivEn'
+import ActualizarEnemigo from './ActualizarEnemigo'
+import ActualizarNivel from './ActualizarNivel'
+import ActualizarNivEn from './ActualizarNiven'
 
 function App() {
 
@@ -23,6 +26,10 @@ function App() {
         <Route path='/crearnivel' element={<CrearNivel/>}></Route>
         <Route path='/nenemigo' element={<NivEnGet/>}></Route>
         <Route path='/cne' element={<CrearNivEn/>}></Route>
+        <Route path='/enemigo/:iden' element={<ActualizarEnemigo/>}></Route>
+        <Route path='/nivel/:idnivel' element={<ActualizarNivel/>}></Route>
+        <Route path='/nenemigo/:idniven' element={<ActualizarNivEn/>}></Route>
+
       </Routes>
     </BrowserRouter>
   </div>

@@ -24,7 +24,7 @@ function NivEnGet(){
 
     const Actualizar = (id) => {
         (id)
-        navigate(`/niven/${id}`)
+        navigate(`/nenemigo/${id}`)
     }
 
     async function Eliminar(id){
